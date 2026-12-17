@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">راصد الأعمال</string>
+    <string name="notification_channel_name">تنبيهات العلامة التجارية</string>
+    <string name="notification_channel_desc">إشعارات فورية عند رصد إشارات لعلامتك التجارية أو محتوى هام على الويب والتواصل الاجتماعي</string>
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_sources">المصادر</string>
+    <string name="nav_alerts">التنبيهات</string>
+    <string name="nav_summaries">الخلاصة</string>
+    <string name="nav_agent">الوكيل</string>
+    <string name="ai_placeholder_banner">متصل مباشرةً بـ Gemini عبر Firebase AI Logic لتحليل مصادرك وتوليد خلاصات تجارية حقيقية.</string>
+    <string name="ai_placeholder_badge">مدعوم بـ Gemini</string>
+    <string name="action_scan_now">فحص المصادر الآن</string>
+    <string name="action_scanning">جاري الفحص…</string>
+    <string name="action_generate_summary">توليد خلاصة تجارية</string>
+    <string name="action_add_source">إضافة مصدر</string>
+    <string name="action_add_rule">إضافة قاعدة رصد</string>
+    <string name="action_enable_notifications">تفعيل الإشعارات</string>
+    <string name="action_test_alert">إرسال إشعار تجريبي</string>
+    <string name="cd_hero_banner">صورة بانر الذكاء التجاري</string>
+    <string name="cd_agent_avatar">أيقونة وكيل راصد الأعمال</string>
+    <string name="cd_add_source">إضافة حساب تواصل أو صفحة ويب</string>
+    <string name="cd_send_message">إرسال الرسالة</string>
+    <string name="cd_share_summary">مشاركة الخلاصة التجارية</string>
+    <string name="cd_delete_item">حذف العنصر</string>
+    <string name="cd_toggle_theme">تبديل المظهر الفاتح والداكن</string>
+    <string name="cd_open_link">فتح الرابط الخارجي</string>
+    <string name="cd_mark_read">تحديد كمقروء</string>
+</resources>

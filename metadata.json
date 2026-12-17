@@ -1,0 +1,6 @@
+{
+  "name": "راصد الأعمال",
+  "description": "وكيل ذكاء اصطناعي يربط حسابات التواصل الاجتماعي وصفحات الويب ويقدم خلاصة تجارية ذكية وفرص نمو قابلة للتنفيذ",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
